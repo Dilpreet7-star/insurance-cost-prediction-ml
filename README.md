@@ -1,6 +1,6 @@
 # Medical Insurance Cost Prediction – Regression Pipeline
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dilpreet7-star/insurance-cost-prediction-ml/blob/main/YOUR_NOTEBOOK_NAME.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dilpreet7-star/insurance-cost-prediction-ml/blob/main/ML_PROJECT_2.ipynb)
 
 A regression project that predicts individual medical insurance charges
 from age, sex, BMI, number of children, smoking status and region.
@@ -8,7 +8,7 @@ from age, sex, BMI, number of children, smoking status and region.
 ## Dataset
 1,338 records with 6 features and the target `charges`. After removing
 1 duplicate row, 1,337 records remained (1,069 for training, 268 for testing).
-Source: Medical Cost Personal Datasets (Kaggle) – [add link].
+Source: Medical Cost Personal Datasets (Kaggle) – [https://www.kaggle.com/].
 
 ## Approach
 1. EDA: charges distribution, smoker vs. non-smoker charges, BMI vs. charges,
